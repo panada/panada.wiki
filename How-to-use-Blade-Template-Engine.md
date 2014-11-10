@@ -32,6 +32,7 @@ The current UNIX timestamp is {{{ time() }}}
 <?php
 namespace Controllers;
 use Resources;
+use Philo\Blade\Blade;
 
 class Home extends Resources\Controller
 {    
@@ -42,7 +43,7 @@ class Home extends Resources\Controller
         $views = APP . 'views';
         $cache = APP . 'cache';
         
-        $blade = new \Philo\Blade\Blade($views, $cache);
+        $blade = new Blade($views, $cache);
         echo $blade->view()->make('hello', array('name'=>'Mandriva'));
     }
 }
