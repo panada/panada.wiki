@@ -19,15 +19,16 @@ views
 
 3. Create a blade template file within views folder, for example:
 
-views/hello.blade.php
+```php
+// views/hello.blade.php
+Hello, {{{ $name }}}.
 
-    Hello, {{{ $name }}}.
-
-    The current UNIX timestamp is {{{ time() }}}
+The current UNIX timestamp is {{{ time() }}}
+```
 
 3. Create a method in a controller who called this blade package:
 
-```
+```php
 <?php
 namespace Controllers;
 use Resources;
