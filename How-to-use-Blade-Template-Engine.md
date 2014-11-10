@@ -43,7 +43,7 @@ class Home extends Resources\Controller
         $cache = APP . 'cache';
         
         $blade = new \Philo\Blade\Blade($views, $cache);
-        echo $blade->view()->make('blade.hello', array('name'=>'Mandriva'));
+        echo $blade->view()->make('hello', array('name'=>'Mandriva'));
     }
 }
 ```
