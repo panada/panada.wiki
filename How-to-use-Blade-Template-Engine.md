@@ -1,5 +1,3 @@
-# How to use Blade Template Engine
-
 Blade is a Template Engine use natively in Laravel. To use this package in your Panada project you can install it via composer. To get it works follow this steps:
 
 1. Go to your root project and run:
