@@ -1,5 +1,3 @@
-# How to Setup Nginx Webserver
-
 [Nginx](http://wiki.nginx.org/Main) is a free, open-source, high-performance and extremely fast HTTP server. To get it works with your Panada project, you can use the following sample server config:
 
 ```
