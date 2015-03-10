@@ -4,7 +4,7 @@ Make soure you have enable alias option in config file located in app/config/mai
 ```
 'alias' => [
     'controller' => [
-	'class' => 'User',
+	'class' => 'Alias',
 	'method' => 'index'
     ],
 ],
