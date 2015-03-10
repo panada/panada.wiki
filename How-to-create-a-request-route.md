@@ -1,4 +1,4 @@
-## This the way how you can route request in Panada
+This the way how you can route request in Panada
 
 ```
 <?php
