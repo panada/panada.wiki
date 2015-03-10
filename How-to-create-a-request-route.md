@@ -1,5 +1,16 @@
 This the way how you can route request in Panada
 
+Make soure you have enable alias option in config file located in app/config/main.php
+```
+'alias' => [
+    'controller' => [
+	'class' => 'User',
+	'method' => 'index'
+    ],
+],
+```
+
+This is your controller Alias looks like:
 ```
 <?php
 namespace Controllers;
