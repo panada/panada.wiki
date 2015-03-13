@@ -52,7 +52,7 @@ class Alias
 	if( in_array($args[0], ['katalog', 'koleksi']) ) {
 	    
 	    try {
-		throw new \esources\HttpException('Page not found!');
+		throw new \Resources\HttpException('Page not found!');
 	    }
 	    catch(\Exception $e) {
 		
