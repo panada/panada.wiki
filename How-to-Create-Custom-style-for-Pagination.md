@@ -1,6 +1,6 @@
 I assume you already know how to create basic pagination in Panada. But if you don't you can red this documentation [http://panadaframework.com/documentation/id/classes/pagination.html](http://panadaframework.com/documentation/id/classes/pagination.html)
 
-To create custom style of pagination, the first thing you have to do is set **noHref** option in **Pagination** lib to false as following controller:
+To create custom style of pagination, the first thing you have to do is set **noHref** option in **Pagination** lib to **true** as following controller:
 
 ```
 <?php
