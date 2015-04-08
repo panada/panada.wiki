@@ -64,8 +64,6 @@ class Alias
 		);
 	    }
 	}
-	
-	throw new \esources\HttpException('Page not found!');
     }
 }
 ```
