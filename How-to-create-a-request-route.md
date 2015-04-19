@@ -52,16 +52,15 @@ class Alias
 	if( in_array($args[0], ['katalog', 'koleksi']) ) {
 	    
 	    try {
-		throw new \Resources\HttpException('Page not found!');
-	    }
-	    catch(\Exception $e) {
-		
-		$route[$args[0]]['class'] = new $route[$args[0]]['class'];
+                $route[$args[0]]['class'] = new $route[$args[0]]['class'];
 		
 		call_user_func_array(
 		    array_values($route[$args[0]]),
 		    array_slice($args, 1)
 		);
+	    }
+	    catch(\Exception $e) {
+		throw new \Resources\HttpException('Page not found!');
 	    }
 	}
     }
