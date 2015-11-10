@@ -10,9 +10,19 @@ use Resources;
 
 class ViewTemplate extends Resources\Controller
 {
+    private static $instance = false;
+
     public function header()
     {
         return $this->output('header', array(), true);
+    }
+
+    public static function __callStatic($name, $arguments)
+    {
+        if( ! self::$instance )
+            self::$instance = new ViewTemplate;
+
+        return call_user_func_array(array(self::$instance, $name), $arguments);
     }
 }
 ```
